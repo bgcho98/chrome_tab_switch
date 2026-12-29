@@ -1,0 +1,66 @@
+{
+  "name": {
+    "message": "최근 탭 전환기 - PinkMandarin"
+  },
+  "shortName": {
+    "message": "최근 탭 전환기"
+  },
+  "description": {
+    "message": "Ctrl+Tab으로 최근에 쓴 탭 5개를 미리보기로 띄우고, Ctrl을 떼면 이동합니다."
+  },
+  "cmdNext": {
+    "message": "다음 최근 탭 선택"
+  },
+  "cmdPrev": {
+    "message": "이전 최근 탭 선택"
+  },
+  "untitled": {
+    "message": "제목 없음"
+  },
+  "setupTitle": {
+    "message": "Ctrl+Tab 연결하기"
+  },
+  "setupIntro": {
+    "message": "Chrome 설정 화면에서는 Ctrl+Tab을 지정할 수 없습니다. 아래 명령을 한 번 실행하면 연결됩니다. 연결하지 않아도 현재 단축키로 쓸 수 있습니다."
+  },
+  "setupStep1": {
+    "message": "단축키 설정 화면을 엽니다."
+  },
+  "setupOpen": {
+    "message": "단축키 설정 열기"
+  },
+  "setupStep2": {
+    "message": "그 화면에서 개발자 도구를 열고 Console 탭을 선택합니다. Mac은 Cmd+Option+J, Windows는 Ctrl+Shift+J입니다."
+  },
+  "setupStep3": {
+    "message": "아래 명령을 붙여넣고 Enter를 누릅니다. 붙여넣기가 막히면 안내에 따라 allow pasting을 직접 입력합니다."
+  },
+  "setupCopy": {
+    "message": "명령 복사"
+  },
+  "setupCopied": {
+    "message": "복사했습니다"
+  },
+  "setupWhat": {
+    "message": "이 명령은 이 확장의 단축키 두 개만 바꿉니다. 다른 설정은 건드리지 않습니다."
+  },
+  "none": {
+    "message": "없음"
+  },
+  "statusOk": {
+    "message": "연결됐습니다. 현재 단축키: $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNo": {
+    "message": "아직 연결되지 않았습니다. 현재 단축키: $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  }
+}

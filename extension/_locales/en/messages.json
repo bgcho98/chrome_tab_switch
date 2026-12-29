@@ -1,0 +1,66 @@
+{
+  "name": {
+    "message": "Recent Tab Switcher - PinkMandarin"
+  },
+  "shortName": {
+    "message": "Recent Tab Switcher"
+  },
+  "description": {
+    "message": "Ctrl+Tab shows your 5 most recent tabs with previews. Release Ctrl to switch."
+  },
+  "cmdNext": {
+    "message": "Select next recent tab"
+  },
+  "cmdPrev": {
+    "message": "Select previous recent tab"
+  },
+  "untitled": {
+    "message": "Untitled"
+  },
+  "setupTitle": {
+    "message": "Connect Ctrl+Tab"
+  },
+  "setupIntro": {
+    "message": "Chrome does not let you assign Ctrl+Tab in its settings. Run the command below once to connect it. Until then, you can use the current shortcut."
+  },
+  "setupStep1": {
+    "message": "Open the shortcut settings page."
+  },
+  "setupOpen": {
+    "message": "Open shortcut settings"
+  },
+  "setupStep2": {
+    "message": "On that page, open DevTools and select the Console tab. Press Cmd+Option+J on Mac or Ctrl+Shift+J on Windows."
+  },
+  "setupStep3": {
+    "message": "Paste the command below and press Enter. If pasting is blocked, type allow pasting first, as Chrome instructs."
+  },
+  "setupCopy": {
+    "message": "Copy command"
+  },
+  "setupCopied": {
+    "message": "Copied"
+  },
+  "setupWhat": {
+    "message": "This command changes only the two shortcuts of this extension. It does not touch any other setting."
+  },
+  "none": {
+    "message": "none"
+  },
+  "statusOk": {
+    "message": "Connected. Current shortcut: $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusNo": {
+    "message": "Not connected yet. Current shortcut: $KEY$",
+    "placeholders": {
+      "key": {
+        "content": "$1"
+      }
+    }
+  }
+}
